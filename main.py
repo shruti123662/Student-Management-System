@@ -2,7 +2,7 @@
 import json
 import os
 
-FILE = os.path.join(os.path.dirname(__file__), "students.json")
+FILE = os.path.join(os.path.dirname(__file__), "student.json")
 
 
 def load_students():
